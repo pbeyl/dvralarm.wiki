@@ -1,5 +1,7 @@
 Welcome to the dvralarm wiki!
 
 For a quick introduction to dvralarm, please watch the introductory video.
-
 http://youtu.be/TNLu9N0cqLA
+
+A good exim installation howto for the Raspberry Pi is available on the following link
+http://www.sbprojects.net/projects/raspberrypi/exim4.php 
